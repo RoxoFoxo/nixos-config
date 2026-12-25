@@ -179,7 +179,7 @@
 
     tauon
 
-    pkgs_unstable.teamspeak6-client
+    # pkgs_unstable.teamspeak6-client
 
     drawpile
   ];
